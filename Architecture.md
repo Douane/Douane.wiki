@@ -12,4 +12,8 @@ The sources of the kernel module is at https://github.com/Douane/douane-dkms.
 
 ## The daemon
 
-The daemon is the process which communicates with the kernel module. The kernel module will push messages to the daemon for each packets, and the daemon will push the rules to the kernel module.
+The daemon is the process which communicates with the kernel module, using a Netlink socket (Within the [NetlinkListener](https://github.com/Douane/douane-daemon/blob/master/netlink_listener.cpp) class). The kernel module will push messages to the daemon for each packets, and the daemon will push the rules to the kernel module.
+
+Also in order to keep the linux kernel module fast, when a new message arrive from the kernel module, a new thread is created with the message (Executed class is [NetlinkMessageHandler](https://github.com/Douane/douane-daemon/blob/master/netlink_message_handler.cpp)), and then a reply is sent immediately to the kernel module, so that it can immediately block or allow the network activity.
+
+Then a D-Bus server (described in the git sub module https://github.com/Douane/douane-dbus) expose some methods which will allow a process, like the [douane-dialog](https://github.com/Douane/douane-dialog), to show the detected applications to the user, and inform the daemon is the user allow or deny its activities.
