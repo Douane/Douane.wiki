@@ -29,6 +29,7 @@ Next you need the daemon:
     cd ~/Douane
     git clone https://github.com/Douane/douane-daemon
     cd douane-daemon
+    git submodule init && git submodule update
     make
     sudo make install
 
@@ -47,6 +48,7 @@ As I'm a GNOME fan, I'm developing GNOME applications. So the official dialog wi
     cd ~/Douane
     git clone https://github.com/Douane/douane-dialog
     cd douane-dialog
+    git submodule init && git submodule update
     make
     sudo make install
 
