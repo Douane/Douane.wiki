@@ -26,3 +26,14 @@ You have to install the following libraries development headers:
  - [GTKmm](http://www.gtkmm.org/)
 
 On Ubuntu the packages are `libboost-signals-dev, libdbus-c++-dev, libdbus-1-dev, liblog4cxx10-dev, libgtkmm-3.0-dev`.
+
+## The configurator
+
+This project is a python project. You need to install the following libraries:
+
+ - [Python 3](https://www.python.org/)
+ - [Python GI](https://wiki.gnome.org/action/show/Projects/PyGObject?action=show&redirect=PyGObject)
+ - [Python D-Bus](http://dbus.freedesktop.org/doc/dbus-python/doc/tutorial.html)
+ - [policykit](http://www.freedesktop.org/wiki/Software/polkit/)
+
+On Ubuntu the packages are `python3, python3-gi, policykit-1, python3-dbus, gtktwitterbox`.
