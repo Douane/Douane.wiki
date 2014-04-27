@@ -30,3 +30,12 @@ The sources of the daemon are available at https://github.com/Douane/douane-daem
 This process is very simple. It is composed of a D-Bus client, which connects to the daemon when stating the application, and a GTK window (for the official process) will be shown when an unknown activity is emitted from the daemon.
 
 The sources of the official dialog process are available at https://github.com/Douane/douane-dialog
+
+## The configurator
+
+This process will allow the user to:
+
+ - Enable/disable the firewall (which means that the kernel module will allow all activities without pushing messages to the daemon)
+ - Enable/disable the autostart of the dialog process
+
+It also list the existing rules, fetched from the daemon process, through the D-Bus server.
