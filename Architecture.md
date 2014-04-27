@@ -17,3 +17,9 @@ The daemon is the process which communicates with the kernel module, using a Net
 Also in order to keep the linux kernel module fast, when a new message arrive from the kernel module, a new thread is created with the message (Executed class is [NetlinkMessageHandler](https://github.com/Douane/douane-daemon/blob/master/netlink_message_handler.cpp)), and then a reply is sent immediately to the kernel module, so that it can immediately block or allow the network activity.
 
 Then a D-Bus server (described in the git sub module https://github.com/Douane/douane-dbus) expose some methods which will allow a process, like the [douane-dialog](https://github.com/Douane/douane-dialog), to show the detected applications to the user, and inform the daemon is the user allow or deny its activities.
+
+The daemon is started when the machine is booting up, and it will store the detected activities from the kernel module until the X server is available. The douane-dialog (or any other client to the D-Bus server) starts and will receive all the pending activities.
+
+## Dialog window process
+
+This process is very simple. It is composed of a D-Bus client, which connects to the daemon when stating the application, and a GTK window (for the official process) will be shown when an unknown activity is emitted from the daemon.
