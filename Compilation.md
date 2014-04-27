@@ -1,5 +1,9 @@
 The page describe how to compile the Douane firewall on your machine.
 
+## Dependencies
+
+In order to compile Douane, it is necessary to install a number of libraries before building. Further information on dependencies is given at [https://github.com/Douane/Douane/wiki/Dependencies](https://github.com/Douane/Douane/wiki/Dependencies)
+
 ## Compilation area
 
 In order to keep your machine clean, I recommend you to create a folder where all the source codes will be downloaded and compiled:
