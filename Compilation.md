@@ -12,9 +12,9 @@ In order to keep your machine clean, I recommend you to create a folder where al
 
 This is the very first step in order to install the firewall. The kernel module is written with DKMS, and a Makefile has been written in order to easy the installation:
 
-     git clone https://github.com/Douane/douane-dkms
-     cd douane-dkms
-     sudo make dkms
+    git clone https://github.com/Douane/douane-dkms
+    cd douane-dkms
+    sudo make dkms
 
 The last command will copy/compile/install and load the kernel module on your machine. As it is a DKMS module, next time you install a new kernel, the Douane kernel module will be re-compiled against the new kernel automatically.
 
