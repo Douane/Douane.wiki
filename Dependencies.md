@@ -1,0 +1,18 @@
+This page list all the dependencies of the Douane project.
+
+## The Linux kernel module
+
+You only need to install [dkms](http://linux.dell.com/dkms/).
+
+On Ubuntu the page is named `dkms`.
+
+## The daemon
+
+You have to install the following libraries development headers:
+
+ - [Boost](http://www.boost.org/) : filesystem, regex and signals
+ - [policykit](http://www.freedesktop.org/wiki/Software/polkit/)
+ - [dbus-c++](http://dbus-cplusplus.sourceforge.net/)
+ - [log4cxx](http://logging.apache.org/log4cxx/)
+
+On Ubuntu the packages are `libboost-filesystem-dev libboost-regex-dev libboost-signals-dev policykit-1 libdbus-c++-dev libdbus-1-dev liblog4cxx10-dev`
