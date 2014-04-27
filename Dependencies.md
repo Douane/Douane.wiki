@@ -35,5 +35,6 @@ This project is a python project. You need to install the following libraries:
  - [Python GI](https://wiki.gnome.org/action/show/Projects/PyGObject?action=show&redirect=PyGObject)
  - [Python D-Bus](http://dbus.freedesktop.org/doc/dbus-python/doc/tutorial.html)
  - [policykit](http://www.freedesktop.org/wiki/Software/polkit/)
+ - [GTKTwitterBox](https://github.com/zedtux/gtktwitterbox)
 
 On Ubuntu the packages are `python3, python3-gi, policykit-1, python3-dbus, gtktwitterbox`.
