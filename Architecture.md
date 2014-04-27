@@ -8,7 +8,9 @@ In order to detect the packets, the kernel module uses [Netfilter](http://www.ne
 
 The daemon has a copy of the rules (to define if an application is allowed or not to emit network traffic) in order to reply as fast as possible. You will find a set of methods in order to manage them, at the begin on the C file. (Methods `print_rules`, `append_rule`, `clear_rules`, ...)
 
-The sources of the kernel module is at https://github.com/Douane/douane-dkms.
+When an activity is detected, where there's no rule in the linked list, the linux kernel module blocks the activity (using the `NF_QUEUE` status). All activities are pushed to the daemon process using a network_activity struct described here: https://github.com/Douane/douane-dkms/blob/master/network_activity_message.h.
+
+The sources of the kernel module are available at https://github.com/Douane/douane-dkms.
 
 ## The daemon
 
@@ -20,6 +22,11 @@ Then a D-Bus server (described in the git sub module https://github.com/Douane/d
 
 The daemon is started when the machine is booting up, and it will store the detected activities from the kernel module until the X server is available. The douane-dialog (or any other client to the D-Bus server) starts and will receive all the pending activities.
 
+
+The sources of the daemon are available at https://github.com/Douane/douane-daemon.
+
 ## Dialog window process
 
 This process is very simple. It is composed of a D-Bus client, which connects to the daemon when stating the application, and a GTK window (for the official process) will be shown when an unknown activity is emitted from the daemon.
+
+The sources of the official dialog process are available at https://github.com/Douane/douane-dialog
