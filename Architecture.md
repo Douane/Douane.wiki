@@ -35,6 +35,9 @@ Here is an example of rules file:
     },
 }
 ```
+The key is the SHA256 of the process, which allow to ensure that the process located at `/usr/lib/gvfs/gvfsd-smb` is the correct one, and also to treat as a new application a new version of the process.
+Then the value is the path of the process, used in order to retrieve the information about the process to be shown on the dialog window.
+And finally the **allowed** attribute to define if the process has been allowed or rejected by the user.
 
 The sources of the daemon are available at https://github.com/Douane/douane-daemon.
 
