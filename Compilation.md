@@ -38,7 +38,7 @@ You can already see the daemon activities from the Douane log file:
 
 ## The dialog process
 
-As I'm a GNOME fan, I'm developing GNOME applications. So the official dialog window (screenshots shown on the Douaneapp.com website and the Github main repository) is a GTK process.
+As I'm a GNOME fan, I'm developing GNOME applications. So the official dialog window (screenshots shown on the [Douaneapp.com](http://douaneapp.com) website and [the Github main repository](/Douane/Douane)) is a GTK process.
 
     cd ~/Douane
     git clone https://github.com/Douane/douane-dialog
