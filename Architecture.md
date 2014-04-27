@@ -22,6 +22,19 @@ Then a D-Bus server (described in the git sub module https://github.com/Douane/d
 
 The daemon is started when the machine is booting up, and it will store the detected activities from the kernel module until the X server is available. The douane-dialog (or any other client to the D-Bus server) starts and will receive all the pending activities.
 
+Finally the daemon is responsible to persist the rules on the disk. They are saved as JSON, in a file restricted to the root user.
+
+Here is an example of rules file:
+
+```
+{
+    "00e7832b1075ea72990227f446b85db204aec302deda54ae4f460148ab88f2fa":
+    {
+        "path": "\/usr\/lib\/gvfs\/gvfsd-smb",
+        "allowed": "true"
+    },
+}
+```
 
 The sources of the daemon are available at https://github.com/Douane/douane-daemon.
 
