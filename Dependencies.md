@@ -15,4 +15,14 @@ You have to install the following libraries development headers:
  - [dbus-c++](http://dbus-cplusplus.sourceforge.net/)
  - [log4cxx](http://logging.apache.org/log4cxx/)
 
-On Ubuntu the packages are `libboost-filesystem-dev libboost-regex-dev libboost-signals-dev policykit-1 libdbus-c++-dev libdbus-1-dev liblog4cxx10-dev`
+On Ubuntu the packages are `libboost-filesystem-dev libboost-regex-dev libboost-signals-dev policykit-1 libdbus-c++-dev libdbus-1-dev liblog4cxx10-dev`.
+
+## The dialog process
+
+You have to install the following libraries development headers:
+
+ - [Boost](http://www.boost.org/) : signals
+ - [dbus-c++](http://dbus-cplusplus.sourceforge.net/)
+ - [GTKmm](http://www.gtkmm.org/)
+
+On Ubuntu the packages are `libboost-signals-dev, libdbus-c++-dev, libdbus-1-dev, liblog4cxx10-dev, libgtkmm-3.0-dev`.
