@@ -25,7 +25,7 @@ You have to install the following libraries development headers:
  - [dbus-c++](http://dbus-cplusplus.sourceforge.net/)
  - [GTKmm](http://www.gtkmm.org/)
 
-On Ubuntu the packages are `libboost-signals-dev, libdbus-c++-dev, libdbus-1-dev, liblog4cxx10-dev, libgtkmm-3.0-dev`.
+On Ubuntu the packages are `libboost-signals-dev libdbus-c++-dev libdbus-1-dev liblog4cxx10-dev libgtkmm-3.0-dev`.
 
 ## The configurator
 
