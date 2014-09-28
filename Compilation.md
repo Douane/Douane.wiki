@@ -56,7 +56,7 @@ Now you need to start it:
 
     douane-dialog &
 
-And you should probably see it quite immediately.
+And you should probably see it quit immediately.
 
 ## The configurator
 
