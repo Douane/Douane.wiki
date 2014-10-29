@@ -63,10 +63,6 @@ And you should probably see it quit immediately.
 Finally, in order to start/stop the firewall, and manage the rules, you'll need the configurator:
 
     cd ~/Douane
-    git clone https://github.com/zedtux/gtktwitterbox
-    cd gtktwitterbox
-    sudo python setup.py install
-    cd -
     git clone https://github.com/Douane/douane-configurator
     cd douane-configurator
     sudo python setup.py install
