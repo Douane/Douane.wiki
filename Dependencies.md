@@ -37,4 +37,4 @@ This project is a python project. You need to install the following libraries:
  - [policykit](http://www.freedesktop.org/wiki/Software/polkit/)
  - [GTKTwitterBox](https://github.com/zedtux/gtktwitterbox)
 
-On Ubuntu the packages are `python3, python3-gi, policykit-1, python3-dbus, gtktwitterbox`.
+On Ubuntu the packages are `python3 python3-gi policykit-1 python3-dbus`.
