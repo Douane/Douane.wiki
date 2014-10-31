@@ -60,7 +60,9 @@ And you should probably see it quit immediately.
 
 ## The configurator
 
-Finally, in order to start/stop the firewall, and manage the rules, you'll need the configurator:
+Finally, in order to start/stop the firewall, and manage the rules, you'll need the configurator.
+
+**Please note that you must run the setup.py install with python 3.**
 
     cd ~/Douane
     git clone https://github.com/Douane/douane-configurator
