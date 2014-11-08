@@ -67,6 +67,6 @@ Finally, in order to start/stop the firewall, and manage the rules, you'll need 
     cd ~/Douane
     git clone https://github.com/Douane/douane-configurator
     cd douane-configurator
-    sudo python setup.py install
+    sudo python3 setup.py install
 
 Now you should got a Douane application in your applications.
