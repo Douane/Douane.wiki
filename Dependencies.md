@@ -4,7 +4,7 @@ This page list all the dependencies of the Douane project.
 
 You only need to install [dkms](http://linux.dell.com/dkms/).
 
-On Ubuntu the page is named `dkms`.
+On Debian and Ubuntu the page is named `dkms`.
 
 ## The daemon
 
@@ -15,7 +15,7 @@ You have to install the following libraries development headers:
  - [dbus-c++](http://dbus-cplusplus.sourceforge.net/)
  - [log4cxx](http://logging.apache.org/log4cxx/)
 
-On Ubuntu the packages are `libboost-filesystem-dev libboost-regex-dev libboost-signals-dev policykit-1 libdbus-c++-dev libdbus-1-dev liblog4cxx10-dev`.
+On Debian and Ubuntu the packages are `libboost-filesystem-dev libboost-regex-dev libboost-signals-dev policykit-1 libdbus-c++-dev libdbus-1-dev liblog4cxx10-dev libssl-dev`.
 
 ## The dialog process
 
@@ -25,7 +25,7 @@ You have to install the following libraries development headers:
  - [dbus-c++](http://dbus-cplusplus.sourceforge.net/)
  - [GTKmm](http://www.gtkmm.org/)
 
-On Ubuntu the packages are `libboost-signals-dev libdbus-c++-dev libdbus-1-dev liblog4cxx10-dev libgtkmm-3.0-dev`.
+On Debian and Ubuntu the packages are `libboost-signals-dev libdbus-c++-dev libdbus-1-dev liblog4cxx10-dev libgtkmm-3.0-dev`.
 
 ## The configurator
 
@@ -37,4 +37,4 @@ This project is a python project. You need to install the following libraries:
  - [policykit](http://www.freedesktop.org/wiki/Software/polkit/)
  - [GTKTwitterBox](https://github.com/zedtux/gtktwitterbox)
 
-On Ubuntu the packages are `python3 python3-gi policykit-1 python3-dbus`.
+On Debian and Ubuntu the packages are `python3 python3-gi policykit-1 python3-dbus`.
