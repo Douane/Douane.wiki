@@ -54,7 +54,7 @@ As I'm a GNOME fan, I'm developing GNOME applications. So the official dialog wi
 
 Now you need to start it:
 
-    douane-dialog &
+    /opt/douane/bin/douane-dialog &
 
 And you should probably see it quit immediately.
 
