@@ -1,5 +1,9 @@
 This page list all the dependencies of the Douane project.
 
+## General
+
+The very first package to install is `build-essential` in order to compile anything.
+
 ## The Linux kernel module
 
 You only need to install [dkms](http://linux.dell.com/dkms/).
