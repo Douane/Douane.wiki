@@ -2,13 +2,15 @@ This page list all the dependencies of the Douane project.
 
 ## General
 
-The very first package to install is `build-essential` in order to compile anything.
+The very first thing to install is the compilation tools.
+
+On Debian and Ubuntu the package is named `build-essential`.
 
 ## The Linux kernel module
 
 You only need to install [dkms](http://linux.dell.com/dkms/).
 
-On Debian and Ubuntu the page is named `dkms`.
+On Debian and Ubuntu the package is named `dkms`.
 
 ## The daemon
 
