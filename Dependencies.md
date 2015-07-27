@@ -42,5 +42,7 @@ This project is a python project. You need to install the following libraries:
  - [Python D-Bus](http://dbus.freedesktop.org/doc/dbus-python/doc/tutorial.html)
  - [policykit](http://www.freedesktop.org/wiki/Software/polkit/)
  - [GTKTwitterBox](https://github.com/zedtux/gtktwitterbox)
+ - [GTK+](http://www.gtk.org/)
 
-On Debian and Ubuntu the packages are `python3 python3-gi policykit-1 python3-dbus`.
+
+On Debian and Ubuntu the packages are `gtk+3.0 python3 python3-gi policykit-1 python3-dbus`.
