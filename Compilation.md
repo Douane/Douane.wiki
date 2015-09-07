@@ -45,9 +45,8 @@ You can already see the daemon activities from the Douane log file:
 As I'm a GNOME fan, I'm developing GNOME applications. So the official dialog window (screenshots shown on the [Douaneapp.com](http://douaneapp.com) website and [the Github main repository](/Douane/Douane)) is a GTK process.
 
     cd ~/Douane
-    git clone https://github.com/Douane/douane-dialog
+    git clone --recursive https://github.com/Douane/douane-dialog
     cd douane-dialog
-    git submodule init && git submodule update
     make
     sudo make install
 
