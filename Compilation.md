@@ -34,6 +34,7 @@ Next you need the daemon:
 
 Now you need to start it:
 
+    systemctl daemon-reload
     sudo service douane start
 
 You can already see the daemon activities from the Douane log file:
