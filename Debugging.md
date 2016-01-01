@@ -15,5 +15,8 @@ Then run `sudo make rebuilddkms` in order to remove the current running kernel m
 Doing a `tail -f /var/log/kern.log` should show you some lines like this:
 
 ```
-
+Jan  1 12:32:03 debian kernel: [ 2679.822497] douane:1055:netfiler_packet_hook: NF_ACCEPT (No daemon).
+Jan  1 12:32:13 debian kernel: [ 2689.838386] douane:658:task_has_open_file: fd_null_max: 0 | MAX_FD_NULL: 9
+Jan  1 12:32:13 debian kernel: [ 2689.838390] douane:754:print_tcp_packet: TCP | [seq:3031605401|ack_seq:82200042]	FLAGS=-A---- | TGID 0:	10.0.2.15:51836 --> 52.27.123.81:443 (/usr/lib/iceweasel/iceweasel|swapper/0) {W:65320|0} NF_ACCEPT.
+Jan  1 12:32:13 debian kernel: [ 2689.838391] douane:1055:netfiler_packet_hook: NF_ACCEPT (No daemon).
 ```
