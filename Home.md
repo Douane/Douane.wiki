@@ -6,6 +6,7 @@ I'm going to explain the architecture of the firewall and how to compile it.
  - [The Douane architecture](/Douane/Douane/wiki/Architecture)
  - [The Douane dependencies](/Douane/Douane/wiki/Dependencies)
  - [The Douane compilation](/Douane/Douane/wiki/Compilation)
+ - [Debugging Douane](/Douane/Douane/wiki/Debugging)
  - [Douane packages](/Douane/Douane/wiki/Packages)
 
 ## Where to ask ?
