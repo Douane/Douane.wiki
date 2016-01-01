@@ -20,3 +20,19 @@ Jan  1 12:32:13 debian kernel: [ 2689.838386] douane:658:task_has_open_file: fd_
 Jan  1 12:32:13 debian kernel: [ 2689.838390] douane:754:print_tcp_packet: TCP | [seq:3031605401|ack_seq:82200042]	FLAGS=-A---- | TGID 0:	10.0.2.15:51836 --> 52.27.123.81:443 (/usr/lib/iceweasel/iceweasel|swapper/0) {W:65320|0} NF_ACCEPT.
 Jan  1 12:32:13 debian kernel: [ 2689.838391] douane:1055:netfiler_packet_hook: NF_ACCEPT (No daemon).
 ```
+
+### douane-daemon
+
+The douane-daemon process has a `-D` flag to enable the debug logs. This flag can be passed manually, executing the following in a terminal:
+
+```
+/opt/douane/douaned -D
+```
+
+or in [the `/etc/init.d/douane` file setting the `DOUANEOPTIONS`](https://github.com/Douane/douane-daemon/blob/master/init.d/douane#L19) as the following:
+
+```
+...
+DOUANEOPTIONS="-D"
+...
+```
