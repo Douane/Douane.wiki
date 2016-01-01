@@ -21,9 +21,13 @@ Jan  1 12:32:13 debian kernel: [ 2689.838390] douane:754:print_tcp_packet: TCP |
 Jan  1 12:32:13 debian kernel: [ 2689.838391] douane:1055:netfiler_packet_hook: NF_ACCEPT (No daemon).
 ```
 
-### douane-daemon
+### douane-daemon & douane-dialog
 
-The douane-daemon process has a `-D` flag to enable the debug logs. This flag can be passed manually, executing the following in a terminal:
+The douane-daemon and douane-dialog processes have a `-D` flag to enable the debug logs.
+
+#### douane-daemon
+
+This flag can be passed manually, executing the following in a terminal:
 
 ```
 /opt/douane/douaned -D
@@ -35,4 +39,12 @@ or in [the `/etc/init.d/douane` file setting the `DOUANEOPTIONS`](https://github
 ...
 DOUANEOPTIONS="-D"
 ...
+```
+
+#### douane-dialog
+
+This flag can be passed manually, executing the following in a terminal:
+
+```
+/opt/douane/bin/douane-dialog -D
 ```
