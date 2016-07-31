@@ -36,16 +36,6 @@ Next you need the daemon:
     make
     sudo make install
 
-Now you need to start it:
-
-    systemctl daemon-reload
-    sudo service douane start
-
-From this point on, all your applications are blocked from using the network.
-You can already see the daemon activities from the Douane log file:
-
-    tail -f /var/log/douane.log
-
 ## The dialog process
 
 As I'm a GNOME fan, I'm developing GNOME applications. So the official dialog window (screenshots shown on the [Douaneapp.com](http://douaneapp.com) website and [the Github main repository](/Douane/Douane)) is a GTK process.
@@ -74,3 +64,15 @@ Finally, in order to start/stop the firewall, and manage the rules, you'll need 
     sudo python3 setup.py install
 
 Now you should got a Douane application in your applications.
+
+## Starting the Douane
+
+Now you need to start it:
+
+    systemctl daemon-reload
+    sudo service douane start
+
+From this point on, all your applications are blocked from using the network.
+You can already see the daemon activities from the Douane log file:
+
+    tail -f /var/log/douane.log
