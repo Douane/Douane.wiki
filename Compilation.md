@@ -12,6 +12,10 @@ In order to keep your machine clean, I recommend you to create a folder where al
     mkdir Douane
     cd Douane/
 
+## Source Code Manager
+
+All the following steps will need the `git` scm. The package is named `git`.
+
 ## The kernel module
 
 This is the very first step in order to install the firewall. The kernel module is written with DKMS, and a Makefile has been written in order to easy the installation:
