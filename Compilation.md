@@ -41,6 +41,7 @@ Now you need to start it:
     systemctl daemon-reload
     sudo service douane start
 
+From this point on, all your applications are blocked from using the network.
 You can already see the daemon activities from the Douane log file:
 
     tail -f /var/log/douane.log
