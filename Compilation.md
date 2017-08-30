@@ -76,3 +76,7 @@ From this point on, all your applications are blocked from using the network.
 You can already see the daemon activities from the Douane log file:
 
     tail -f /var/log/douane.log
+
+## Debugging
+
+In the case you're facing issues, have a look at [the Debugging Wiki page](https://github.com/Douane/Douane/wiki/Debugging).
