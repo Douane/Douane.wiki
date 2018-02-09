@@ -11,7 +11,7 @@ I'm going to explain the architecture of the firewall and how to compile it.
 
 ## Where to ask ?
 
-The project is divided in multiple repositories as the architecture of the project has been designed in order to allow anyone to replace a peace by its own code.
+The project is divided in multiple repositories as the architecture of the project has been designed in order to allow anyone to replace a piece by its own code.
 The side effect of this is that users could be confused when opening issues.
 
 So let's solve this by a simple list of possible place where to open issues:
