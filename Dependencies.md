@@ -23,6 +23,12 @@ You have to install the following libraries development headers:
 
 On Debian and Ubuntu the packages are `libboost-filesystem-dev libboost-regex-dev libboost-signals-dev policykit-1 libdbus-c++-dev libdbus-1-dev liblog4cxx10-dev libssl-dev`.
 
+**WARNING** the project isn't compatible with g++ 7 yet so please use version 6. In order to do so, here is a command from issue [#91](https://github.com/Douane/Douane/issues/91#issuecomment-386935663):
+
+```
+sudo update-alternatives --install /usr/bin/g++ g++ '/usr/bin/g++-6' 1
+```
+
 ## The dialog process
 
 You have to install the following libraries development headers:
