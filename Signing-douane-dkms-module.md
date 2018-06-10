@@ -22,8 +22,8 @@ make
 
 ```
 **Step 4: Sign the Douane DKMS modules**
+If you've rebooted already, be sure to redifine keydir:
 ```
-#if you've rebooted already, be sure to redifine keydir.
 sudo /usr/src/linux-headers-$(uname -r)/scripts/sign-file sha256 $keydir/MOK.priv $keydir/MOK.der douane.ko
 ```
 Put key away somewhere safe. Alternatively, you can just shred it and repeat step 1 and step 2 everytime you want to sign something.
