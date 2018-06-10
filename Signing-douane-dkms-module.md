@@ -1,6 +1,8 @@
 Modern motherboard and laptop UEFI have a feature called Secure Boot where the hardware will not allow you to run kernels or even install modules for these Kernels unless they've been signed by a recognized entity such as Canonical. This is an excellent security feature which will protect you from malicious unsigned kernels or modules but it is inconvenient when one is trying to install custom kernels or modules compiled from source. 
 
-Luckily as the owner of the machine, you are able to install your own keys and sign with them. In this tutorial, I will show you how to sign your own modules and install the keys on your machine. I would recommend you do this in an offline environment and that you not store the keys on the machine you're trying to protect or that you shred them after installing them and the signing is finished. Keeping the keys around will weaken Secure Boot.
+Luckily as the owner of the machine, you are able to install your own keys and sign with them. In this tutorial, I will show you how to sign your own modules and install the keys on your machine. 
+
+I would recommend you do this in an offline environment and that you not store the keys on the machine you're trying to protect or that you shred them after installing them and the signing is finished. Keeping the keys around will weaken Secure Boot in the event that a malicious party gets their hands on it.
 
 **Step 1: Make the Key**
 ```
