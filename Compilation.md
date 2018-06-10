@@ -28,7 +28,11 @@ The last command will copy/compile/install and load the kernel module on your ma
 
 ## The kernel module (signed instructions)
 
-Some machines use an UEFI security feature known as Secure Boot. Most manufacturers will have it enabled by default. If  Secure Boot is enabled, you will most likely get an error saying that the module has not been signed with an appropriate key and will not be installed when you try to follow the instructions above. If you get this error, [you can either sign the module by following these instruction](https://github.com/Douane/Douane/wiki/How-to-Sign-and-Install-douane-dkms-for-Machines-Using-Secure-Boot) or go into the UEFI menu and disable Secure Boot (not recommended).
+Some machines use an UEFI security feature known as Secure Boot. Most manufacturers will have it enabled by default. If  Secure Boot is enabled, following the instructions above will result an error saying that the module has not been signed with an appropriate key. 
+
+If you get this error, you can either: 
+* [sign the module by following these instructions](https://github.com/Douane/Douane/wiki/How-to-Sign-and-Install-douane-dkms-for-Machines-Using-Secure-Boot) 
+* or go into the UEFI menu and disable Secure Boot.
 
 ## The daemon
 
